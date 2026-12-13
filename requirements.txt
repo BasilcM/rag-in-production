@@ -1,0 +1,11 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30   # [standard] matters: without httptools/uvloop, keep-alive requests were ~8x slower in our load test
+psycopg[binary,pool]>=3.2
+pgvector>=0.3
+numpy>=1.26
+httpx>=0.27
+prometheus-client>=0.20
+openai>=1.50
+anthropic>=0.40
+# dev / tests
+pytest>=8

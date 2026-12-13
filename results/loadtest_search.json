@@ -1,0 +1,26 @@
+[
+  {
+    "concurrency": 1,
+    "rps": 158.9,
+    "p50_ms": 6.1,
+    "p95_ms": 8.4,
+    "errors": 0,
+    "requests": 2382
+  },
+  {
+    "concurrency": 8,
+    "rps": 272.6,
+    "p50_ms": 28.9,
+    "p95_ms": 45.3,
+    "errors": 0,
+    "requests": 4093
+  },
+  {
+    "concurrency": 32,
+    "rps": 254.4,
+    "p50_ms": 122.2,
+    "p95_ms": 198.0,
+    "errors": 0,
+    "requests": 3828
+  }
+]

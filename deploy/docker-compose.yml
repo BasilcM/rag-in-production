@@ -1,0 +1,36 @@
+# Postgres + pgvector and the RAG API.
+#   docker compose -f deploy/docker-compose.yml up --build
+#   docker compose -f deploy/docker-compose.yml exec api python scripts/build_corpus.py --out data/pydocs
+#   docker compose -f deploy/docker-compose.yml exec api python scripts/ingest.py data/pydocs --tenant demo
+name: rag-stack
+
+services:
+  db:
+    image: pgvector/pgvector:pg16             # pin an exact version tag in production
+    environment:
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: rag
+    command: >
+      postgres -c shared_buffers=1GB -c maintenance_work_mem=1GB
+               -c max_parallel_maintenance_workers=2 -c effective_cache_size=3GB
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U postgres"], interval: 5s, retries: 20 }
+
+  api:
+    build: { context: .., dockerfile: Dockerfile }
+    environment:
+      DATABASE_URL: postgresql://postgres:postgres@db:5432/rag
+      EMBEDDER: ${EMBEDDER:-hash}              # hash (offline) | openai (any OpenAI-compatible /embeddings)
+      EMBED_MODEL: ${EMBED_MODEL:-}
+      EMBED_DIM: ${EMBED_DIM:-384}
+      EMBED_BASE_URL: ${EMBED_BASE_URL:-}
+      EMBED_API_KEY: ${EMBED_API_KEY:-}
+      RERANK_URL: ${RERANK_URL:-}              # e.g. a TEI /rerank endpoint
+      LLM_PROVIDER: ${LLM_PROVIDER:-}          # empty = offline extractive answers
+      LLM_MODEL: ${LLM_MODEL:-claude-haiku-5-5}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+    ports: ["8000:8000"]
+    depends_on: { db: { condition: service_healthy } }
+
+volumes:
+  pgdata:

@@ -1,0 +1,54 @@
+[
+  {
+    "mode": "vector",
+    "hit@1": 0.5238095238095238,
+    "hit@5": 0.7380952380952381,
+    "mrr@10": 0.6162698412698413,
+    "p50_ms": 2.017658499994468,
+    "p95_ms": 3.227251999987857,
+    "misses": [
+      "read and write comma separated values files",
+      "generate a cryptographically strong random token for a password reset link",
+      "serialize Python objects to a byte stream and load them back",
+      "measure how long a small code snippet takes to execute",
+      "generate universally unique identifiers",
+      "pack and unpack binary data into C structs",
+      "embedded SQL database stored in a single file",
+      "iterator building blocks like chain, cycle and permutations",
+      "print a calendar for a month or a year",
+      "what does the ENOENT error code mean",
+      "persistent dictionary backed by a file that stores pickled objects"
+    ]
+  },
+  {
+    "mode": "keyword",
+    "hit@1": 0.5476190476190477,
+    "hit@5": 0.8571428571428571,
+    "mrr@10": 0.6803571428571429,
+    "p50_ms": 2.7769680000346852,
+    "p95_ms": 4.792226000063238,
+    "misses": [
+      "read and write comma separated values files",
+      "serialize Python objects to a byte stream and load them back",
+      "TLS/SSL wrapper for encrypted socket connections",
+      "embedded SQL database stored in a single file",
+      "named tuples, deque and Counter container types",
+      "what does the ENOENT error code mean"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "hit@1": 0.5714285714285714,
+    "hit@5": 0.8809523809523809,
+    "mrr@10": 0.7045918367346938,
+    "p50_ms": 4.813916999978574,
+    "p95_ms": 7.170831000053113,
+    "misses": [
+      "serialize Python objects to a byte stream and load them back",
+      "generate universally unique identifiers",
+      "TLS/SSL wrapper for encrypted socket connections",
+      "embedded SQL database stored in a single file",
+      "what does the ENOENT error code mean"
+    ]
+  }
+]

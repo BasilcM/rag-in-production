@@ -1,0 +1,42 @@
+{"q": "How do I parse command line arguments and generate help messages?", "doc": "argparse"}
+{"q": "compute a SHA-256 digest of some bytes", "doc": "hashlib"}
+{"q": "read and write comma separated values files", "doc": "csv"}
+{"q": "generate a cryptographically strong random token for a password reset link", "doc": "secrets"}
+{"q": "run another program and capture its output", "doc": "subprocess"}
+{"q": "serialize Python objects to a byte stream and load them back", "doc": "pickle"}
+{"q": "exact decimal arithmetic for money without floating point rounding errors", "doc": "decimal"}
+{"q": "measure how long a small code snippet takes to execute", "doc": "timeit"}
+{"q": "a priority queue using a binary heap", "doc": "heapq"}
+{"q": "create a temporary file that is deleted automatically", "doc": "tempfile"}
+{"q": "compare two sequences of text and show the differences", "doc": "difflib"}
+{"q": "pretty print nested data structures", "doc": "pprint"}
+{"q": "mean, median and standard deviation of a list of numbers", "doc": "statistics"}
+{"q": "encode and decode JSON", "doc": "json"}
+{"q": "compress data with the DEFLATE algorithm", "doc": "zlib"}
+{"q": "LZMA xz compression", "doc": "lzma"}
+{"q": "generate universally unique identifiers", "doc": "uuid"}
+{"q": "regular expression pattern matching", "doc": "re"}
+{"q": "interactive source code debugger with breakpoints", "doc": "pdb"}
+{"q": "write unit tests with test cases and assertions", "doc": "unittest"}
+{"q": "run examples embedded in docstrings as tests", "doc": "doctest"}
+{"q": "type hints like Optional, Union and generics", "doc": "typing"}
+{"q": "pack and unpack binary data into C structs", "doc": "struct"}
+{"q": "low level networking interface with sockets", "doc": "socket"}
+{"q": "send an email through an SMTP server", "doc": "smtplib"}
+{"q": "TLS/SSL wrapper for encrypted socket connections", "doc": "ssl"}
+{"q": "embedded SQL database stored in a single file", "doc": "sqlite3"}
+{"q": "read INI style configuration files", "doc": "configparser"}
+{"q": "guess the MIME type of a file from its name", "doc": "mimetypes"}
+{"q": "shallow and deep copy of objects", "doc": "copy"}
+{"q": "iterator building blocks like chain, cycle and permutations", "doc": "itertools"}
+{"q": "named tuples, deque and Counter container types", "doc": "collections"}
+{"q": "Unix shell style wildcard filename matching", "doc": "fnmatch"}
+{"q": "prompt for a password without echoing it to the terminal", "doc": "getpass"}
+{"q": "translate messages for internationalization with message catalogs", "doc": "gettext"}
+{"q": "print a calendar for a month or a year", "doc": "calendar"}
+{"q": "convert between RGB and HSV colour systems", "doc": "colorsys"}
+{"q": "look up the Unicode character database, like category of a character", "doc": "unicodedata"}
+{"q": "what does the ENOENT error code mean", "doc": "errno"}
+{"q": "persistent dictionary backed by a file that stores pickled objects", "doc": "shelve"}
+{"q": "schedule events to run at a given time with a general purpose event scheduler", "doc": "sched"}
+{"q": "abstract syntax tree of Python source code", "doc": "ast"}
