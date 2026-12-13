@@ -102,7 +102,10 @@ def test_small_tenant_is_not_starved_by_hnsw_filtering():
             c.execute("SET LOCAL hnsw.ef_search = 10")
             raw = c.execute("SELECT id FROM chunks WHERE tenant_id = 'tiny' ORDER BY embedding <=> %s LIMIT 5",
                             (vecs[100],)).fetchall()
-        assert len(raw) < 5
+        if tuple(int(x) for x in store.version.split(".")[:2]) < (0, 8):
+            # Older pgvector: the plain HNSW query really does come back short.
+            # (pgvector 0.8 estimates filtered costs better and may avoid the index here.)
+            assert len(raw) < 5
         for _ in range(7):  # more than psycopg's prepare threshold
             assert len(store.vector_search(vecs[100], "tiny", ["public"], k=5, ef_search=10)) == 5
     finally:
